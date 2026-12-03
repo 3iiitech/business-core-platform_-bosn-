@@ -1,0 +1,15 @@
+name: business_core_platform_bosn
+description: Cross-platform core package for the 3III Business OS Nexus.
+version: 0.1.0
+repository: https://github.com/3iiitech/business-core-platform-bosn-
+
+# Keep the package Dart-only so it can be used by both Dart and Flutter apps.
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+# Platforms supported by this package. The package uses no platform-specific APIs.
+platforms:
+  android:
+  ios:
+  macos:
+  web:
