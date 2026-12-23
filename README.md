@@ -92,6 +92,13 @@ It uses no Flutter SDK dependency or platform-specific APIs, so it can be
 consumed by both Dart applications and Flutter applications. Flutter desktop
 support is currently declared for macOS; Linux and Windows are not declared.
 
+## Basecamp integration catalog
+
+The package includes `assets/basecamp_integrations.json`, a JSON catalog
+generated from the [Basecamp integrations directory data](https://github.com/basecamp/bc-integrations/blob/master/integrations.yml).
+The catalog contains category and integration records for applications that
+connect to Basecamp.
+
 ## Development
 
 ```sh

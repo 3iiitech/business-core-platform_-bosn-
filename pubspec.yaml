@@ -13,3 +13,6 @@ platforms:
   ios:
   macos:
   web:
+
+assets:
+  - assets/basecamp_integrations.json

@@ -183,6 +183,17 @@ P0 ต้องเสร็จก่อน P2 ส่วน P1 ทำคู่ข
 
 บันทึกส่งต่อ
 
+2026-12-23 — Copilot
+
+• เป้าหมายของงาน: เพิ่มรายการ integrations ของ Basecamp เป็น JSON catalog และลงทะเบียนใน package assets
+• ฐานอ้างอิง (branch / commit): didactic-potato / 937f47c
+• ทำเสร็จแล้ว: สร้าง assets/basecamp_integrations.json จาก integrations.yml (9 หมวดหมู่, 129 รายการ), เพิ่ม assets ใน pubspec.yaml และคำอธิบายใน README.md
+• ยังค้าง: ไม่มี; ข้อมูล upstream เป็นเพียง catalog snapshot และยังไม่มี Dart parser หรือ public API ตามขอบเขตที่ผู้ใช้ไม่ได้เลือก
+• ผลทดสอบ (คำสั่งและผล หรือ "ไม่ได้รัน" พร้อมเหตุผล): Ruby JSON validation ผ่าน 9 categories และ 129 integrations; dart pub get และ dart analyze ไม่ได้รันเพราะไม่มีคำสั่ง dart ในสภาพแวดล้อม
+• การตัดสินใจและผู้อนุมัติ: ผู้ใช้เลือกรูปแบบ JSON catalog; ไม่แก้ LICENSE, IP Owner หรือ Baseline
+• ความเสี่ยงหรือข้อควรระวัง: Catalog เป็น snapshot จาก upstream และ URL ตัวอย่างในข้อความเป็น `.ymll` ซึ่งไม่ถูกต้อง จึงอ้างอิงเป็น `integrations.yml`
+• ขั้นตอนถัดไป: หากต้องการใช้งานในรันไทม์ ให้เพิ่ม Dart model/parser และทดสอบโหลด asset จากแพ็กเกจ
+
 2026-12-04 — Claude
 
 • เป้าหมายของงาน: ร่างบริบทกลางสำหรับส่งต่อระหว่าง AI
