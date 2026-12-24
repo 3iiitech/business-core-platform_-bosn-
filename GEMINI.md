@@ -183,6 +183,17 @@ P0 ต้องเสร็จก่อน P2 ส่วน P1 ทำคู่ข
 
 บันทึกส่งต่อ
 
+2026-12-24 — Copilot
+
+- เป้าหมายของงาน: เพิ่ม Dart catalog linter สำหรับ assets/basecamp_integrations.json โดยอ้างอิงโครงสร้าง lint จาก commit Helm ที่ผู้ใช้ระบุ
+- ฐานอ้างอิง (branch / commit): upgraded-pancake / dcb854c
+- ทำเสร็จแล้ว: เพิ่ม public API lintBasecampCatalog/lintBasecampCatalogJson, ตรวจ source/categories/integrations/category references/URLs/duplicates, export API ผ่าน entry library, เพิ่ม test cases และ README usage
+- ยังค้าง: รัน Dart SDK ยังไม่ได้ในสภาพแวดล้อมปัจจุบัน
+- ผลทดสอบ (คำสั่งและผล หรือ "ไม่ได้รัน" พร้อมเหตุผล): Ruby JSON validation ผ่าน 9 categories และ 129 integrations พร้อม category references และ URL uniqueness; dart pub get/dart test/dart analyze ยังไม่ได้รันเพราะไม่มีคำสั่ง dart
+- การตัดสินใจและผู้อนุมัติ: ผู้ใช้เลือกขอบเขต Basecamp catalog linting; ไม่แก้ LICENSE, IP Owner หรือ Baseline
+- ความเสี่ยงหรือข้อควรระวัง: ยังไม่มี Dart SDK สำหรับ compile/test ในสภาพแวดล้อมนี้; การตรวจกับ Helm เป็นแนวคิดโครงสร้าง ไม่ใช่การย้าย Go implementation แบบตรงตัว
+- ขั้นตอนถัดไป: ติดตั้ง Dart SDK หรือรัน dart pub get, dart analyze และ dart test
+
 2026-12-23 — Copilot
 
 • เป้าหมายของงาน: เพิ่มรายการ integrations ของ Basecamp เป็น JSON catalog และลงทะเบียนใน package assets

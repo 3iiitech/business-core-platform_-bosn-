@@ -4,3 +4,5 @@
 /// macOS, and the web. Keep shared APIs free of platform-specific dependencies
 /// so applications can use the same package across these targets.
 library;
+
+export 'src/basecamp_catalog_lint.dart';
