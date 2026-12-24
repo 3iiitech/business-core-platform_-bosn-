@@ -16,3 +16,6 @@ platforms:
 
 assets:
   - assets/basecamp_integrations.json
+
+dev_dependencies:
+  test: ^1.25.0

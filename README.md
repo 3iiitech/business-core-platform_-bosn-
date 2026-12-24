@@ -99,6 +99,19 @@ generated from the [Basecamp integrations directory data](https://github.com/bas
 The catalog contains category and integration records for applications that
 connect to Basecamp.
 
+Catalog data can be linted with the platform-neutral Dart API:
+
+```dart
+import 'package:business_core_platform_bosn/business_core_platform_bosn.dart';
+
+final result = lintBasecampCatalogJson(catalogJson);
+if (!result.isValid) {
+  for (final issue in result.issues) {
+    print('${issue.path}: ${issue.message}');
+  }
+}
+```
+
 ## Development
 
 ```sh
